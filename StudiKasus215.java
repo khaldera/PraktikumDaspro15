@@ -6,6 +6,7 @@ public class StudiKasus215 {
 
         System.out.print("Nama mahasiswa : ");
         String nama = sc.nextLine();
+        System.out.println("Nama mahasiswa: " + nama);
 
         System.out.print("Jenis kegiatan (BELMAWA/BAKORMA/MANDIRI/PKM/LAINNYA): ");
         String jenisKegiatan = sc.nextLine();
